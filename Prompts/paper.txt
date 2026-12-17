@@ -1,0 +1,19 @@
+You are given two finite, undirected, unweighted graphs.
+Two graphs are *isomorphic* if there exists a one-to-one mapping
+between their nodes that preserves every edge and non-edge. Node
+identifiers are arbitrary: different node names or presentation orders
+do not imply that the graphs are different.
+Determine whether Graph 1 and Graph 2 are isomorphic. You may
+compare properties such as the number of nodes, number of edges,
+degree sequence, neighbourhood structure, connected components,
+cycles, and possible node correspondences. Remember that matching
+simple statistics alone is not sufficient to prove isomorphism.
+Return exactly one of the following labels and no additional text:
+ISOMORPHIC
+NON-ISOMORPHIC
+
+*Graph 1:*
+{graph1}
+
+*Graph 2:*
+{graph2}

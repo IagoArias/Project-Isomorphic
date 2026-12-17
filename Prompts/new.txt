@@ -1,0 +1,7 @@
+Return if the two graphs are ISOMORPHIC or NON-ISOMORPHIC
+
+*Graph 1:*
+{graph1}
+
+*Graph 2:*
+{graph2}
